@@ -13,7 +13,7 @@ Fork of [fiqri19102002/android_device_xiaomi_marble](https://github.com/fiqri191
 | Security Patch | `2026-11-01` |
 | Build Date | `2026-12-01` (`19:31:06 CET`) |
 | Kernel | Linux 6.6 (Kleaf) + KernelSU-Next + SUSFS |
-| Kernel Source | [theonix-dev/android_kernel_xiaomi_marble](https://github.com/theonix-dev/android_kernel_xiaomi_marble/tree/lineage-24.0-6.6-ksun-susfs) |
+| Kernel Source | [theonix-dev/android_kernel_xiaomi_marble-6.6](https://github.com/theonix-dev/android_kernel_xiaomi_marble-6.6/tree/lineage-24.0-6.6-ksun-susfs) |
 
 ## Hardware Specifications
 

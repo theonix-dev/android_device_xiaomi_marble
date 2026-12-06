@@ -11,7 +11,7 @@
 
   <!-- Kleaf 6.6 kernel (forked with KernelSU-Next + SUSFS) & vendor modules/devicetrees -->
   <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-build" name="fiqri19102002/android_kernel_xiaomi_marble-build" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
-  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-kernel" name="theonix-dev/android_kernel_xiaomi_marble" remote="gh" revision="refs/heads/lineage-24.0-6.6-ksun-susfs" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-kernel" name="theonix-dev/android_kernel_xiaomi_marble-6.6" remote="gh" revision="refs/heads/lineage-24.0-6.6-ksun-susfs" />
   <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-devicetrees" name="fiqri19102002/android_kernel_xiaomi_marble-devicetrees" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
   <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-modules" name="fiqri19102002/android_kernel_xiaomi_marble-modules" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
 
