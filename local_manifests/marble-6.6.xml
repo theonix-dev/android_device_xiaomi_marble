@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="gh" fetch="https://github.com" />
+
+  <!-- AOSP kernel-6.6 Kleaf platform & toolchains from LineageOS manifest snippets -->
+  <include name="manifests/snippets/kernel-6.6.xml" />
+
+  <!-- Device trees (forked from fiqri19102002 lineage-24.0-6.6) -->
+  <project path="device/xiaomi/marble" name="theonix-dev/android_device_xiaomi_marble" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
+  <project path="device/xiaomi/miuicamera-marble" name="fiqri19102002/android_device_xiaomi_miuicamera-marble" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
+
+  <!-- Kleaf 6.6 kernel (forked with KernelSU-Next + SUSFS) & vendor modules/devicetrees -->
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-build" name="fiqri19102002/android_kernel_xiaomi_marble-build" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-kernel" name="theonix-dev/android_kernel_xiaomi_marble" remote="gh" revision="refs/heads/lineage-24.0-6.6-ksun-susfs" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-devicetrees" name="fiqri19102002/android_kernel_xiaomi_marble-devicetrees" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
+  <project path="kernel/platform/kernel-6.6/vendor/xiaomi/marble-modules" name="fiqri19102002/android_kernel_xiaomi_marble-modules" remote="gh" revision="refs/heads/lineage-24.0-6.6" />
+
+  <!-- Vendor blobs (pavelc4-labs 6.6) & LineageOS hardware/xiaomi -->
+  <project path="vendor/xiaomi/marble" name="pavelc4-labs/vendor_xiaomi_marble" remote="gh" revision="refs/heads/lineage-24.0-6.6" clone-depth="1" />
+  <project path="vendor/xiaomi/miuicamera-marble" name="pavelc4-labs/vendor_xiaomi_miuicamera-marble" remote="gh" revision="refs/heads/lineage-24.0-6.6" clone-depth="1" />
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="gh" revision="refs/heads/lineage-24.0" />
+
+  <!-- SM8450 6.6 CAF HAL forks -->
+  <remove-project path="hardware/qcom-caf/sm8450-6.6/audio/pal" />
+  <remove-project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" />
+  <remove-project path="hardware/qcom-caf/sm8450-6.6/display/hal" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="fiqri19102002/android_vendor_qcom_opensource_arpal-lx" remote="gh" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="fiqri19102002/android_hardware_qcom_audio-ar" remote="gh" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="fiqri19102002/android_hardware_qcom_display" remote="gh" revision="refs/heads/lineage-24.0-caf-sm8450-6.6" />
+</manifest>
